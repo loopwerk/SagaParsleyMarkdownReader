@@ -1,5 +1,5 @@
 import Foundation
-import PathKit
+import SagaPathKit
 import Saga
 @testable import SagaParsleyMarkdownReader
 import XCTest
